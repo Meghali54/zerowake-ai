@@ -16,7 +16,7 @@ ZeroWake can change production only when the engineer's own transcript contains 
 
 ## HackOdisha 6.0 Overview
 
-Created and modified by **[Meghali Dutta (`@meghali54`)](https://github.com/meghali54)** for **HackOdisha 6.0**, focused on real-world production reliability and zero-trust execution boundaries:
+Created by **[Meghali Dutta (`@meghali54`)](https://github.com/meghali54)** for **HackOdisha 6.0**, focused on real-world production reliability and zero-trust execution boundaries:
 
 - **Voice-gated production safety:** An LLM can suggest a tool call, but only exact spoken/typed phrases verified against the AssemblyAI transcript—with per-word confidence scoring and channel isolation—can unlock a change.
 - **Zero-trust blast-radius control:** Strict code and data allowlists (`sg.restore_ingress`, `sg.revoke_ingress`, `ecs.force_redeploy`), golden security-group snapshots, dry-runs under a scoped remediator role, and Step Functions verification before marking an incident resolved.
