@@ -5,4 +5,4 @@ strands-agents==1.56.0
 aws-lambda-powertools[tracer]==3.35.0
 pydantic==2.13.5
 litellm==1.101.0
-pyyaml==6.0.3
+pyyaml==6.0.4
